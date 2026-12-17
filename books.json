@@ -1,12 +1,123 @@
 [
   {
-    "id": "calc-thomas",
-    "title": "Thomas' Calculus",
-    "author": "George B. Thomas",
+    "id": "calc-1",
+    "title": "Calculus I (Single Variable)",
+    "author": "James Stewart, Daniel K. Clegg, Saleem Watson, Lothar Redlin",
     "region": "English",
-    "category": "Calculus",
-    "pdfStatus": "Reference Only",
-    "storeName": "Sample Book Store",
+    "category": "Calculus I",
+    "pdfStatus": "PDF Available",
+    "pdfUrl": "pdfs/james-stewart-calculus.pdf",
+    "storeName": "Book Reference",
+    "storeUrl": "https://openstax.org/details/books/calculus-volume-1"
+  },
+  {
+    "id": "calc-2",
+    "title": "Calculus II (Series & Integration)",
+    "author": "James Stewart, Daniel K. Clegg, Saleem Watson, Lothar Redlin",
+    "region": "English",
+    "category": "Calculus II",
+    "pdfStatus": "PDF Available",
+    "pdfUrl": "pdfs/james-stewart-calculus.pdf",
+    "storeName": "Book Reference",
+    "storeUrl": "https://openstax.org/details/books/calculus-volume-2"
+  },
+  {
+    "id": "calc-3",
+    "title": "Calculus III (Multivariable)",
+    "author": "James Stewart, Daniel K. Clegg, Saleem Watson, Lothar Redlin",
+    "region": "English",
+    "category": "Calculus III",
+    "pdfStatus": "PDF Available",
+    "pdfUrl": "pdfs/james-stewart-calculus.pdf",
+    "storeName": "Book Reference",
+    "storeUrl": "https://openstax.org/details/books/calculus-volume-3"
+  },
+  {
+    "id": "alg-lay",
+    "title": "Linear Algebra and Its Applications",
+    "author": "David C. Lay",
+    "region": "English",
+    "category": "Linear Algebra",
+    "pdfStatus": "PDF Available",
+    "pdfUrl": "pdfs/lay-linear-algebra.pdf",
+    "storeName": "Book Reference",
+    "storeUrl": "https://linear.axler.net/"
+  },
+  {
+    "id": "alg-anton",
+    "title": "Elementary Linear Algebra",
+    "author": "Howard Anton",
+    "region": "English",
+    "category": "Linear Algebra",
+    "pdfStatus": "PDF Available",
+    "pdfUrl": "pdfs/anton-linear-algebra.pdf",
+    "storeName": "Book Reference",
+    "storeUrl": "https://linear.axler.net/"
+  },
+  {
+    "id": "alg-bhatti",
+    "title": "Linear Algebra (ZR Bhatti)",
+    "author": "Z. R. Bhatti",
+    "region": "Pakistani",
+    "category": "Linear Algebra",
+    "pdfStatus": "PDF Available",
+    "pdfUrl": "pdfs/zr-bhatti-algebra.pdf",
+    "storeName": "Book Reference",
+    "storeUrl": "https://example.com"
+  },
+  {
+    "id": "ode-bvp",
+    "title": "Differential Equations with Boundary Value Problems",
+    "author": "Standard ODE Text",
+    "region": "English",
+    "category": "ODE",
+    "pdfStatus": "PDF Available",
+    "pdfUrl": "pdfs/ode-boundary-value.pdf",
+    "storeName": "Book Reference",
+    "storeUrl": "https://math.libretexts.org/Bookshelves/Differential_Equations"
+  },
+  {
+    "id": "maple-primer",
+    "title": "Maple: A Primer",
+    "author": "Bernard V. Liengme",
+    "region": "English",
+    "category": "Maple & Computing",
+    "pdfStatus": "PDF Available",
+    "pdfUrl": "pdfs/Maple%20A%20Primer%20by%20Bernard%20V.%20Liengme%20-%20book%20-%20v%20good.pdf",
+    "storeName": "Book Reference",
+    "storeUrl": "https://www.maplesoft.com/"
+  },
+  {
+    "id": "data-analysis-notes",
+    "title": "Data Analysis Notes & Reference",
+    "author": "Course & Reference Notes",
+    "region": "English",
+    "category": "Data Analysis",
+    "pdfStatus": "PDF Available",
+    "pdfUrl": "pdfs/Data-Analysis-pdf.pdf",
+    "storeName": "Book Reference",
+    "storeUrl": "https://example.com"
+  },
+  {
+    "id": "excel-bible",
+    "title": "Excel 2019 Bible",
+    "author": "Michael Alexander et al.",
+    "region": "English",
+    "category": "Data Analysis",
+    "pdfStatus": "PDF Available",
+    "pdfUrl": "pdfs/%5BMichael%20Alexander%2C%20et%20al%5D%20Excel%202019%20Bible.pdf",
+    "storeName": "Book Reference",
+    "storeUrl": "https://example.com"
+  },
+  {
+    "id": "cpp-deitel",
+    "title": "C++ How to Program (10th Edition)",
+    "author": "Paul & Harvey Deitel",
+    "region": "English",
+    "category": "Programming",
+    "pdfStatus": "PDF Available",
+    "pdfUrl": "pdfs/Deitel%20C++%20How%20to%20Program%2010th%20edition%20Global%20Edition%202017.pdf",
+    "storeName": "Book Reference",
     "storeUrl": "https://example.com"
   }
 ]
